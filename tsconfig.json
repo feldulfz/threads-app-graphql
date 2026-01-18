@@ -5,6 +5,14 @@
     "rootDir": "./src",
     "outDir": "./build",
 
+    // From Prisma Recommended Settings for postgres
+    // "module": "ESNext",
+    // "moduleResolution": "node",
+    // "target": "ES2023",
+    // // "strict": true,
+    // "esModuleInterop": true,
+    // // "ignoreDeprecations": "6.0",    
+
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
     "module": "nodenext",
@@ -40,5 +48,7 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-  }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "prisma.config.ts", "src/generated"]
 }
